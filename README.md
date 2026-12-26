@@ -165,7 +165,7 @@ NEXT_PUBLIC_FIREBASE_MESSAGING_SENDER_ID=your-messaging-sender-id
 NEXT_PUBLIC_FIREBASE_APP_ID=your-app-id
 
 # Gemini API Key (optional — enables EcoGPT chat and OCR scanner)
-NEXT_PUBLIC_GEMINI_API_KEY=your-gemini-api-key
+# Gemini: no environment variable. Each user pastes their own key in the AI Coach panel.
 ```
 
 > **Note:** The Gemini API key can also be configured at runtime through the EcoAI Hub interface.
