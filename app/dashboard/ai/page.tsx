@@ -140,7 +140,7 @@ Provide highly actionable, hyper-localized advice. Keep responses formatting cle
     setChatMessages(prev => [...prev, { role: "user", text: userMessage }]);
     setChatLoading(true);
 
-    const activeKey = geminiKey || process.env.NEXT_PUBLIC_GEMINI_API_KEY;
+    const activeKey = geminiKey;
 
     if (!activeKey) {
       setChatMessages(prev => [
@@ -210,7 +210,7 @@ Provide highly actionable, hyper-localized advice. Keep responses formatting cle
     setScanStatus("scanning");
     setScanLogs(["Document detected...", "Initiating OCR scan..."]);
 
-    const activeKey = geminiKey || process.env.NEXT_PUBLIC_GEMINI_API_KEY;
+    const activeKey = geminiKey;
 
     if (!activeKey) {
       setScanLogs(prev => [...prev, "Error: Gemini API Key is required to process and extract details from bills/receipts. Please configure the key."]);
